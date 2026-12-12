@@ -16,11 +16,9 @@ The attacker manipulates the `category` parameter to bypass the original SQL fil
 
 ```sql
 '+OR+1=1--
-``
-before`
+```
 <img width="1213" height="579" alt="Screenshot from 2026-12-12 11-58-18" src="https://github.com/user-attachments/assets/b01efb62-2d75-4a58-809a-2c578a0f339c" />
-
-after 
+ 
 <img width="1270" height="854" alt="Screenshot from 2026-12-12 11-57-25" src="https://github.com/user-attachments/assets/d74b5471-28d8-494e-b0b0-451e807ba956" />
 
 **Result:** The injected condition bypasses the intended filter, allowing hidden products to appear.
